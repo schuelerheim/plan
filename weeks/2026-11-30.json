@@ -1,0 +1,72 @@
+{
+  "week": "30.11. bis 04.12.2026",
+  "days": [
+    {
+      "day": "Montag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Mozzarella und Tomaten", "allergens": ["G"] },
+        { "name": "Salbeischnitzel mit Kartoffelkroketten, Bohnen", "allergens": ["L", "F", "A", "C"] },
+        { "name": "Banane", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Mozzarella und Tomaten", "allergens": ["G"] },
+        { "name": "Farfalle mit Tomatensauce, Ricotta und Rucola", "allergens": ["A", "G", "L", "F"] },
+        { "name": "Marmorkuchen", "allergens": ["A", "C", "G"] }
+      ]
+    },
+    {
+      "day": "Dienstag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Vegetarische Gerstensuppe", "allergens": ["A", "L", "F"] },
+        { "name": "Forrellenfillet in Weißweinsauce, Kartoffelpüree, Fenchel", "allergens": ["D", "G"] },
+        { "name": "Obstsalat", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Vegetarische Gerstensuppe", "allergens": ["A", "L", "F"] },
+        { "name": "Gulaschsuppe mit Brot", "allergens": ["L", "F", "A"] },
+        { "name": "Buchteln mit Vanillesauce", "allergens": ["C", "A", "G"] }
+      ]
+    },
+    {
+      "day": "Mittwoch",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Backerbsensuppe", "allergens": ["A", "G"] },
+        { "name": "Spinatknödel mit Parmesan und Butter", "allergens": ["C", "A", "G"] },
+        { "name": "Pudding", "allergens": ["A", "C", "G", "H", "F"] }
+      ],
+      "dinner": [
+        { "name": "Nikolausfeier: 18.30 Uhr gemeinsames Abendessen (Sitzplatzreservierung bis Dienstag, 01.12.)", "allergens": [] }
+      ]
+    },
+    {
+      "day": "Donnerstag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Nizzasalat", "allergens": ["D"] },
+        { "name": "Schweinefilet mit Reis und Karotten-Erbsen-Gemüse", "allergens": ["L", "F"] },
+        { "name": "Pfirsichkompott", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Nizzasalat", "allergens": ["D"] },
+        { "name": "Nudel mit frischen Tomaten, Mozzarella, Pesto", "allergens": ["G", "L", "F"] },
+        { "name": "Panna cotta", "allergens": ["A", "C", "G"] }
+      ]
+    },
+    {
+      "day": "Freitag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Tagesuppe", "allergens": [] },
+        { "name": "Gebackene Reisarancini an Tomatensauce", "allergens": ["A", "G", "L", "F"] },
+        { "name": "Obst", "allergens": [] }
+      ],
+      "dinner": []
+    }
+  ]
+}
