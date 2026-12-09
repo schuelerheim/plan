@@ -1,4 +1,4 @@
-name: Add missing main dishes
+name: Add missing main dishes and Siri week
 
 on:
   push:
@@ -6,6 +6,12 @@ on:
       - main
     paths:
       - "weeks/*.json"
+      - "weeks/index.txt"
+      - "scripts/sync-main-dishes.mjs"
+      - "scripts/build-siri-week.mjs"
+      - ".github/workflows/sync-main-dishes.yml"
+  schedule:
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 permissions:
@@ -26,14 +32,17 @@ jobs:
       - name: Add missing main dishes
         run: node scripts/sync-main-dishes.mjs
 
-      - name: Commit generated dish entries
+      - name: Build Siri week file
+        run: node scripts/build-siri-week.mjs
+
+      - name: Commit generated files
         run: |
-          if git diff --quiet -- dishes.json; then
-            echo "No new main dishes to add."
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dishes.json
-          git commit -m "Add new main dishes to dishes.json"
+          git add dishes.json siri/woche.json
+          git commit -m "Update dishes.json and siri/woche.json"
           git push
