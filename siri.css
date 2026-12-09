@@ -1,33 +1,20 @@
-/* Siri-Kurzbefehl: Knopf im dunklen Kopfbereich, gleiche Groesse wie die Wochenwahl. */
-.shortcut-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 2.5rem;
-  padding: 0.5rem 0.85rem;
-  border-radius: 4px;
-  background: var(--control-bg);
-  color: var(--control-ink);
-  font: inherit;
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-decoration: none;
+/* Siri-Kurzbefehl: leiser Textlink am Seitenende, dunkelgrau. */
+.shortcut-note {
+  margin: 1.5rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
 }
 
-.shortcut-link:hover {
-  background: var(--control-hover-bg);
-  text-decoration: underline;
+.shortcut-note a {
+  color: inherit;
   text-underline-offset: 0.15em;
 }
 
-.shortcut-link:focus-visible {
-  outline-color: var(--mast-ink);
-}
-
-@media (max-width: 859px) {
-  .shortcut-link { width: 100%; }
+.shortcut-note a:hover,
+.shortcut-note a:focus-visible {
+  color: var(--ink);
 }
 
 @media print {
-  .shortcut-link { display: none; }
+  .shortcut-note { display: none; }
 }
