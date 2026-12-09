@@ -1,0 +1,5 @@
+/* Tage ohne Gerichte ausblenden (z. B. Montag und Dienstag ohne Plan).
+   Es bleibt also nur, was wirklich auf dem Plan steht. */
+section.day:not(:has(.meal)) {
+  display: none;
+}

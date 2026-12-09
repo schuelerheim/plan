@@ -1,0 +1,55 @@
+{
+  "week": "09. bis 11.12.2026",
+  "days": [
+    {
+      "day": "Montag",
+      "lunch": [],
+      "dinner": []
+    },
+    {
+      "day": "Dienstag",
+      "lunch": [],
+      "dinner": []
+    },
+    {
+      "day": "Mittwoch",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Kartoffelcremesuppe", "allergens": ["L", "G", "F"] },
+        { "name": "Vollkornnudel mit Schinkenrahmsauce und Erbsen", "allergens": ["G", "L", "F"] },
+        { "name": "Joghurt", "allergens": ["G"] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Kartoffelcremesuppe", "allergens": ["L", "G", "F"] },
+        { "name": "Truthahnschnitzel vom Grill mit Tex-Mexkartoffel und Mischgemüse", "allergens": ["A", "C", "G"] },
+        { "name": "Orangen", "allergens": [] }
+      ]
+    },
+    {
+      "day": "Donnerstag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Consommé mit Ei", "allergens": ["L", "C", "F"] },
+        { "name": "Heilbuttfilet mit Salzkartoffel und Brokkoli", "allergens": ["A", "D"] },
+        { "name": "Ananaskompott", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Consommé mit Ei", "allergens": ["L", "C", "F"] },
+        { "name": "Hirtenmaccheroni", "allergens": ["A", "C", "G", "L", "F"] },
+        { "name": "Schwarzwälderschnitte", "allergens": ["C", "A", "G"] }
+      ]
+    },
+    {
+      "day": "Freitag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Tagessuppe", "allergens": [] },
+        { "name": "Pizza", "allergens": ["A", "G"] },
+        { "name": "Obst", "allergens": [] }
+      ],
+      "dinner": []
+    }
+  ]
+}
