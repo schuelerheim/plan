@@ -1,6 +1,6 @@
 # Eine Datei pro Zeile. Der Dateiname ist das Datum des Montags der Woche.
 # Neue Woche: Datei in diesem Ordner anlegen und hier eine Zeile ergänzen.
-# Die Reihenfolge ist egal, die neueste Woche wird automatisch als aktuell gezeigt.
+# Die Reihenfolge ist egal, die neueste Woche wird automatisch als aktuelle gezeigt.
 2026-09-07.json
 2026-09-14.json
 2026-09-21.json
@@ -14,3 +14,4 @@
 2026-11-23.json
 2026-11-30.json
 2026-12-07.json
+2026-12-14.json
