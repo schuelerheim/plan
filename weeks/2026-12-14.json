@@ -50,7 +50,7 @@
       "day": "Donnerstag",
       "lunch": [
         { "name": "Salat vom Buffet", "allergens": [] },
-        { "name": "Conommé mit Backerbsen", "allergens": ["A", "G"] },
+        { "name": "Consommé mit Backerbsen", "allergens": ["A", "G"] },
         { "name": "Schlutzkrapfen mit Parmesan und Olivenöl", "allergens": ["A", "C", "G"] },
         { "name": "Schokoladenpudding", "allergens": ["A", "C", "F", "G", "H"] }
       ],
