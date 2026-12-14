@@ -1,0 +1,72 @@
+{
+  "week": "14.12. bis 18.12.2026",
+  "days": [
+    {
+      "day": "Montag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Kürbiscremesuppe", "allergens": ["L", "F"] },
+        { "name": "Hühnerkeulen mit Wedgeskartoffeln und Peperonata", "allergens": ["F", "M", "N"] },
+        { "name": "Clementinen", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Kürbiscremesuppe", "allergens": ["L", "F"] },
+        { "name": "Fusilli mit Thunfischsauce", "allergens": ["L", "F"] },
+        { "name": "Zitronenschnitte", "allergens": ["C", "A", "G", "L"] }
+      ]
+    },
+    {
+      "day": "Dienstag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Consommé mit Frittaten", "allergens": ["L", "F", "A", "C", "G"] },
+        { "name": "Lasagne Bolognese", "allergens": ["A", "C", "G", "L"] },
+        { "name": "Birnenkompott", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Consommé mit Frittaten", "allergens": ["L", "F", "A", "C", "G"] },
+        { "name": "Kartoffelnocken mit Peperonisauce", "allergens": ["A", "C", "G", "L", "F"] },
+        { "name": "Tiramisù", "allergens": ["C", "A", "G"] }
+      ]
+    },
+    {
+      "day": "Mittwoch",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Gemüsecremesuppe", "allergens": ["L", "G", "F"] },
+        { "name": "Gebackenes Schollenfilet mit Salzkartoffel und Zucchini", "allergens": ["A", "D"] },
+        { "name": "Obstsalat", "allergens": [] }
+      ],
+      "dinner": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Gemüsecremesuppe", "allergens": ["L", "G", "F"] },
+        { "name": "Nudel mit Amatriciana Sauce", "allergens": ["A", "C", "L", "F"] },
+        { "name": "Bayrische Creme", "allergens": ["A", "C", "G"] }
+      ]
+    },
+    {
+      "day": "Donnerstag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Conommé mit Backerbsen", "allergens": ["A", "G"] },
+        { "name": "Schlutzkrapfen mit Parmesan und Olivenöl", "allergens": ["A", "C", "G"] },
+        { "name": "Schokoladenpudding", "allergens": ["A", "C", "F", "G", "H"] }
+      ],
+      "dinner": [
+        { "name": "Gemeinsames Abendessen um 18.30 Uhr (Achtung: Sitzplatzreservierung!)", "allergens": [] }
+      ]
+    },
+    {
+      "day": "Freitag",
+      "lunch": [
+        { "name": "Salat vom Buffet", "allergens": [] },
+        { "name": "Tagessuppe", "allergens": [] },
+        { "name": "Pilzknödel mit Ratatouillegemüse", "allergens": ["A", "C", "G"] },
+        { "name": "Obst", "allergens": [] }
+      ],
+      "dinner": []
+    }
+  ]
+}
